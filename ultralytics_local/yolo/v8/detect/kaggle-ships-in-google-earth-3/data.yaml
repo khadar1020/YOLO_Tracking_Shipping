@@ -1,0 +1,12 @@
+names:
+- boat
+nc: 1
+roboflow:
+  license: CC BY 4.0
+  project: kaggle-ships-in-google-earth-dfqwt
+  url: https://universe.roboflow.com/project/kaggle-ships-in-google-earth-dfqwt/dataset/3
+  version: 3
+  workspace: project
+test: ../test/images
+train: kaggle-ships-in-google-earth-3/train/images
+val: kaggle-ships-in-google-earth-3/valid/images
